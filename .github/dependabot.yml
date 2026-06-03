@@ -17,6 +17,8 @@ updates:
       - dependency-name: "*"
         update-types:
           - "version-update:semver-major"
+      - dependency-name: "@biomejs/biome"
+      - dependency-name: "@arethetypeswrong/cli"
 
     groups:
       development-dependencies:
