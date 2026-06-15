@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-06-15
+
+### Changed
+
+- Update the minimum supported Node.js version to 22.19.0.
+- Update development dependencies.
+- Refresh the Biome configuration.
+- Regenerate the pnpm lockfile.
+
+### Fixed
+
+- Fix vulnerabilities reported by dependency audits.
+- Update vulnerable transitive dependencies to patched versions.
+
 ## [1.2.0] - 2026-05-10
 
 ### Added
@@ -59,7 +73,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release of the npm package.
 
-[Unreleased]: https://github.com/ManuelGil/nspin-esm/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/ManuelGil/nspin-esm/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/ManuelGil/nspin-esm/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/ManuelGil/nspin-esm/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/ManuelGil/nspin-esm/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/ManuelGil/nspin-esm/releases/tag/v1.0.0
